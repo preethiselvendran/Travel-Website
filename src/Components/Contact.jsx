@@ -150,6 +150,7 @@ const Contact = () => {
 
 
 
+
 {/* Gallery Section */}
 <div className='mt-20'>
    <Splide
@@ -202,11 +203,9 @@ const Contact = () => {
 
 
 
+{/* mapping */}
 
-
-   {/* mapping */}
-
-<div className='w-full h-[400px] mt-10 rounded-lg overflow-hidden shadow-lg mt-20'>
+<div className='w-full h-[400px]  rounded-lg overflow-hidden shadow-lg mt-20'>
   <iframe
     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d19804.72834537999!2d-0.18000662409572574!3d51.51752137963385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48761ac4d983e729%3A0xe1406e26f56ccf14!2sEastbourne%20Terrace%2C%20London%20W2%206LG%2C%20UK!5e0!3m2!1sen!2sin!4v1690000000000!5m2!1sen!2sin"
     width="100%"
